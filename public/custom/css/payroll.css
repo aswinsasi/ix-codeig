@@ -1,0 +1,161 @@
+#PayrollNetSalaryWarningModal #PayrollNetSalaryWarningModalHead{
+	color: #F6AE26 !important;
+	font-size:21px;
+	padding-bottom:2%;
+	text-align: center;
+	font-weight: bold;
+}
+#PayrollNetSalaryWarningModal{
+     background-color: rgb(255, 255, 255); 
+     height:auto; 
+     width:42%;
+     margin-left: 25%; 
+     margin-top:5%;
+     padding:20px 20px 20px 20px !important;
+     line-height: 1.62;
+     font-family: Roboto, "Open Sans", Arial, Helvetica; 
+     margin-top: 150px;
+}
+.PayrollNetSalaryWarningModalParagrph{
+	color: #9FA5B7;
+	font-weight: 600;
+}
+.PayrollNetSalaryWarningModalParagrph1{
+	color: #A1A0AE;
+}
+.kt_NetsalaryHead{
+	font-weight: 700 !important;
+	font-size: 20px;
+}
+.kt_NetsalaryVSgrossSalaryParagrph{
+	color: #00A850;
+	font-size: 23px;
+    font-weight: 700
+}
+.kt_NetsalaryVSgrossSalaryParagrph1{
+	color: #A3A6B4;
+}
+.kt_NetsalaryVSgrossSalaryoffcanvas{
+	width:390px !important;
+}
+#kt_NetsalaryVSgrossSalary .noBtn{
+	font-size:12px;
+	border-width: 2px !important;
+}
+#kt_NetsalaryVSgrossSalary .yesBtn{
+	font-size:12px;
+	border-width: 2px !important;
+	float:right;
+}
+#payrollSalaryType{
+	background-color: #F3F6F9;
+	border-color: #F3F6F9;
+
+}
+.payrollSubMenu{
+	background-color: #080b24;
+}
+.payrollSubMenuText{
+	font-weight: 700 !important;
+}
+.payrollSubMenu .menu-link{
+	background-color: #080b24 !important;
+}
+.payrollSubMenu .menu-item-active {
+	border-bottom: none !important;
+}
+.payrollSubMenu .menu-item-active .menu-arrow{
+	color: yellow!important;
+}
+.text-yellow{
+	color: #D5E04E !important;
+}
+.border-yellow{
+	border-bottom: #D5E04E 3px solid;
+}
+.payrollBIKSelectDiv{
+	height: 200px!important;
+	width: 100%
+}
+.payrollBIKSelectDiv .selectType{
+	font-size:15px;
+	font-weight: 700;
+}
+.payrollVehicleBIKDiv{
+	font-weight: 700;
+	width: 100%;
+
+}
+.payrollMedicalBIKDiv{
+	font-weight: 700;
+	width: 100%;
+	height:auto;
+}
+.payrollOtherBIKDiv{
+	font-weight: 700;
+	width: 100%;
+}
+.payrollOtherBIKDiv .text-dark-50{
+	font-size: 12px;
+	color: #A3A6B4 !important;
+	font-weight: 500;
+}
+#BIKformRecord{
+	font-size:15px;
+	font-weight: 700;
+}
+#BIKformRecord .text-dark-50{
+	color: #A3A6B4 !important;
+}
+#payrollBIKBtn{
+	margin: 20px 10px;
+}
+.bikSummary{
+	width: 100%!important;
+}
+.bikSummaryHead{
+	margin-left: 1px;
+}
+#benefitTypeText{
+	color: green!important;
+}
+#BikvehicleType-error{
+ 	position: absolute;
+	margin-top: 17px;
+    margin-left: -14px;
+}
+#createBIKformRecord .payroll_smalltext{
+	font-weight: normal;
+}
+#recurringConfirmModal .card.card-custom.card-stretch{
+    height: inherit;
+}
+#payrollRibbonPopup{
+	background-color: #FCE9EA !important; 
+	height: 40px !important; 
+	width:100% !important;
+	margin-top: -25px !important;
+}
+#payrollRibbonPopup .active-payroll{
+	color: #0B2240 !important;
+	font-weight: 500 !important;
+	font-size: 13px !important;
+}
+#payrollRibbonPopup .swal2-icon{
+	display: flex !important;
+	margin: 10px 0px 0px 35px !important;
+	width: 15px !important;
+	height: 15px !important;
+	border: 2px solid !important;
+}
+#payrollRibbonPopup .swal2-icon-content{
+	font-size: 15px !important;
+}
+.payrollRibbonPopupPara{
+	margin-top: -18px !important;
+	margin-left: 60px !important;
+}
+.recurringView{
+	text-decoration :underline !important;
+	cursor: pointer !important;
+}

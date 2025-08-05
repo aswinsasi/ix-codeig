@@ -1,0 +1,23 @@
+{
+    "name": "google/login",
+    "description": "Google Login for Fenero CRM",
+    "authors": [
+        {
+            "name": "Nijil",
+            "email": "nijil@eolastech.com"
+        }
+    ],
+    "require": {
+        "google/apiclient": "^2.0"
+    },
+    "scripts": {
+        "post-update-cmd": "Google_Task_Composer::cleanup"
+    },
+    "extra": {
+        "google/apiclient-services": [
+            "Drive",
+            "Gmail",
+            "Oauth2"
+        ]
+    }
+}

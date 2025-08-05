@@ -1,0 +1,69 @@
+.qualityReviewForm .heading{
+	font-size: 17px;
+	font-weight: 700;
+}
+#ReviewModal .heading{
+	font-size: 17px;
+	font-weight: 700;
+}
+
+#qualityReviewDiv .card.card-custom.card-stretch{
+	height: 2600px !important;
+}
+#customerReviewDiv .card.card-custom.card-stretch{
+	height: 2600px !important;
+}
+.move-right{
+	float: right;
+	margin-top: 15px;
+}
+.CRbtn{
+	margin-left: 820px !important;
+}
+.CRSaveLaterBtn{
+	padding: .65rem 84px !important;
+}
+#IssueLetterConfirmationModal .form-control{
+	width: 25% !important;
+}
+.topPadding{
+	padding-top: 9px;
+}
+
+ .cellEditing input[type=text]
+{ 
+	width:100%; 
+}
+
+#qualityReviewForm .add{
+	padding: 3px 8px;
+	font-size: 1px;
+}
+ .addDetail{
+	padding: 3px 8px;
+	font-size: 1px;
+}
+#qualityReviewForm .remove{
+	padding: 1px 4px;
+	font-size: 1px;
+}
+#customerReviewDiv .remove{
+	padding: 1px 4px;
+	font-size: 1px;
+}
+#qualityReviewForm .btn i{
+	padding-right: 0px;
+}
+#customerReviewDiv .btn i{
+	padding-right: 0px;
+}
+.debitBalance{
+	color: red;
+}
+.creditBalance{
+	color: red;
+}
+#customerReviewDiv .btn-width{
+	width: 110px;
+}
+
